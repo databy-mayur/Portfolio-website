@@ -1,0 +1,375 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mayur B | Data Analyst Portfolio</title>
+    
+    <!-- Google Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&family=Teko:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <style>
+        /* --- Global Styles --- */
+        :root {
+            --primary-color: #0d47a1; /* A strong, professional blue */
+            --secondary-color: #212529; /* Dark text color */
+            --accent-color: #ffab40; /* A warm, engaging accent */
+            --bg-color: #f8f9fa; /* Light grey background */
+            --card-bg: #ffffff; /* White for cards */
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            background-color: var(--bg-color);
+            color: var(--secondary-color);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Teko', sans-serif;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: var(--primary-color);
+        }
+
+        h1 { font-size: 4rem; margin-bottom: 0; }
+        h2 { font-size: 2.5rem; text-align: center; margin-bottom: 40px; }
+        h3 { font-size: 1.8rem; color: var(--secondary-color); margin-top: 0;}
+
+        a { color: var(--accent-color); text-decoration: none; font-weight: bold; }
+        a:hover { text-decoration: underline; }
+
+        /* --- Header / Hero Section --- */
+        .hero {
+            background-color: var(--card-bg);
+            padding: 60px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            text-align: center;
+        }
+        
+        .hero img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid var(--primary-color);
+            object-fit: cover;
+        }
+
+        .hero-text h1 {
+            color: var(--secondary-color);
+        }
+
+        .hero-text .subtitle {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+            font-family: 'Teko', sans-serif;
+            font-weight: 500;
+        }
+        
+        .hero-buttons {
+            margin-top: 20px;
+        }
+        
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            margin: 5px;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: transform 0.2s ease;
+        }
+        .btn:hover {
+            transform: translateY(-3px);
+            text-decoration: none;
+        }
+        .btn-primary { background-color: var(--primary-color); color: white; }
+        .btn-secondary { background-color: var(--accent-color); color: var(--secondary-color); }
+
+        /* --- Sections & Cards --- */
+        section {
+            padding: 60px 0;
+        }
+        
+        .bg-light { background-color: var(--card-bg); }
+
+        .card {
+            background: var(--card-bg);
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-left: 5px solid var(--accent-color);
+        }
+
+        /* --- Skills Section --- */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .skills-grid ul {
+            list-style-type: none;
+            padding: 0;
+        }
+        .skills-grid li {
+            background: var(--bg-color);
+            padding: 8px 12px;
+            margin-bottom: 8px;
+            border-radius: 5px;
+        }
+        
+        /* --- Projects Section --- */
+        .project-card {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 30px;
+            align-items: center;
+        }
+        .project-card .project-tools {
+            font-style: italic;
+            color: #6c757d;
+        }
+        .project-card ul {
+            padding-left: 20px;
+        }
+
+        /* --- Experience Section --- */
+        .job h3 {
+            display: flex;
+            justify-content: space-between;
+        }
+        .job h3 span {
+            font-family: 'Roboto', sans-serif;
+            font-size: 1rem;
+            font-weight: 300;
+            color: #6c757d;
+        }
+        .job ul {
+            padding-left: 20px;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: var(--secondary-color);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        footer h2 {
+            color: white;
+        }
+        .social-links a {
+            color: white;
+            font-size: 2rem;
+            margin: 0 15px;
+            transition: color 0.3s;
+        }
+        .social-links a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero, .project-card {
+                text-align: center;
+                flex-direction: column;
+                grid-template-columns: 1fr;
+            }
+            .job h3 {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ================================== -->
+    <!-- HERO SECTION: YOUR FIRST IMPRESSION -->
+    <!-- ================================== -->
+    <header class="hero">
+        <!-- 📸 IMPORTANT: Make sure your photo is named 'mayur-photo.jpg' and is in the same folder as this file -->
+        <img src="mayur-photo.jpg" alt="Mayur B">
+        <div class="hero-text">
+            <h1>Mayur Bairagi</h1>
+            <p class="subtitle">Data Analyst | Bridging Customer Insights with Business Strategy</p>
+            <p>Leveraging 4 years of experience in customer-centric roles to uncover data-driven solutions and fuel business growth.</p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View My Projects</a>
+                <!-- 📄 IMPORTANT: Make sure your resume is named 'Mayur_B_Resume.pdf' and is in the same folder -->
+                <a href="Mayur_B_Resume.pdf" class="btn btn-secondary" target="_blank">Download Resume</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ================================== -->
+        <!-- ABOUT ME SECTION: YOUR STORY -->
+        <!-- ================================== -->
+        <section id="about" class="bg-light">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="card">
+                    <p>
+                        My journey into data began on the front lines of customer interaction. For four years as a freelance professional in customer service and pre-sales for a major e-commerce platform, I didn't just talk to customers—I analyzed their behavior, identified recurring issues, and understood their needs on a deep level. I discovered a passion for finding patterns in the chaos and using those insights to drive real change.
+                    </p>
+                    <p>
+                        This experience gave me a unique business acumen that I now combine with a robust technical skill set in <strong>Excel, SQL, Power BI, and Python</strong>. My background in Chemistry (B.Sc.) further honed my analytical and methodical approach to problem-solving. I am driven to translate complex datasets into clear, actionable strategies that improve processes, enhance customer satisfaction, and boost the bottom line.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================== -->
+        <!-- SKILLS SECTION: YOUR TOOLKIT -->
+        <!-- ================================== -->
+        <section id="skills">
+            <div class="container">
+                <h2>Technical & Professional Skills</h2>
+                <div class="skills-grid">
+                    <div class="card">
+                        <h3>Data Analysis & Visualization</h3>
+                        <ul>
+                            <li>Data Collection & Cleaning</li>
+                            <li>Exploratory Data Analysis (EDA)</li>
+                            <li>Statistical Analysis (Mean, Median, Mode)</li>
+                            <li>Interactive Dashboard Creation</li>
+                            <li>Data-Driven Storytelling</li>
+                            <li>Process Improvement Analysis</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Technical Tools</h3>
+                        <ul>
+                            <li><strong>Excel:</strong> VLOOKUP, XLOOKUP, Pivot Tables, Dashboards</li>
+                            <li><strong>SQL:</strong> Joins, Subqueries, Window Functions, DDL/DML</li>
+                            <li><strong>Power BI:</strong> Data Modeling (Star Schema), Power Query (ETL), DAX (Beginner)</li>
+                            <li><strong>Python:</strong> Foundational (Data Types, Control Flow)</li>
+                            <li><strong>AI:</strong> Prompt Engineering, AI-assisted Automation</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>Professional Strengths</h3>
+                        <ul>
+                            <li>Problem-Solving & Analytical Thinking</li>
+                            <li>Communication & Stakeholder Reporting</li>
+                            <li>Team Collaboration & Mentorship</li>
+                            <li>Time Management & Meeting Deadlines</li>
+                            <li>High-Pressure Environment Performance</li>
+                            <li>Customer-Centric Mindset</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================== -->
+        <!-- PROJECTS SECTION: YOUR PROOF -->
+        <!-- ================================== -->
+        <section id="projects" class="bg-light">
+            <div class="container">
+                <h2>Featured Projects</h2>
+
+                <div class="card project-card">
+                    <div class="project-image">
+                        <!-- You can add a screenshot of your dashboard here named 'coffee-dashboard.png' -->
+                        <i class="fa-solid fa-mug-hot" style="font-size: 8rem; text-align:center; display:block; color: #6f4e37;"></i>
+                    </div>
+                    <div class="project-details">
+                        <h3>Coffee Chain Sales Analysis</h3>
+                        <p class="project-tools">Tools: Advanced Excel, Pivot Tables, Slicers, Data Visualization</p>
+                        <p><strong>Objective:</strong> To analyze a comprehensive sales dataset for a coffee chain to identify key trends, top-performing products, and regional sales patterns to inform marketing and inventory strategy.</p>
+                        <ul>
+                            <li>Performed data cleaning and wrangling on a large dataset to ensure accuracy.</li>
+                            <li>Utilized VLOOKUP/XLOOKUP to merge data from multiple sources.</li>
+                            <li>Developed a dynamic dashboard with Pivot Tables and slicers, allowing for interactive exploration of sales by product, size, and location.</li>
+                            <li><strong>Result:</strong> Presented findings that highlighted the top 3 revenue-generating products and identified an underperforming region, providing actionable recommendations for a targeted promotional campaign.</li>
+                        </ul>
+                        <!-- <a href="#">View Dashboard (Coming Soon)</a> -->
+                    </div>
+                </div>
+
+                <div class="card project-card">
+                    <div class="project-image">
+                         <i class="fa-solid fa-chart-line" style="font-size: 8rem; text-align:center; display:block; color: #3b5998;"></i>
+                    </div>
+                    <div class="project-details">
+                        <h3>Social Media Client Analysis (Accenture Virtual Internship)</h3>
+                        <p class="project-tools">Tools: Data Interpretation, PowerPoint, Strategic Communication</p>
+                        <p><strong>Objective:</strong> Acting as a Data Analyst at Accenture, I analyzed multiple large datasets for a social media client to identify content trends and provide strategic recommendations for improving user engagement.</p>
+                        <ul>
+                            <li>Cleaned and prepared three distinct datasets related to content categories, user reactions, and demographics.</li>
+                            <li>Analyzed the data to uncover the top 5 performing content categories and identified a significant overlap in user interests.</li>
+                            <li>Synthesized findings into a professional PowerPoint presentation for senior stakeholders.</li>
+                            <li><strong>Result:</strong> Delivered a clear, data-backed presentation outlining content performance and proposing three strategies to increase platform engagement, demonstrating strong analytical and communication skills.</li>
+                        </ul>
+                        <!-- <a href="#">View Presentation (Coming Soon)</a> -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================================== -->
+        <!-- EXPERIENCE SECTION: YOUR FOUNDATION -->
+        <!-- ================================== -->
+        <section id="experience">
+            <div class="container">
+                <h2>Freelance Experience</h2>
+                <div class="card job">
+                    <h3>Outbound Pre-Sales Associate <span>E-commerce Platform | 1 Year</span></h3>
+                    <ul>
+                        <li>Conducted 100+ daily outbound calls in Hindi and English, pitching products and resolving pre-purchase queries to drive sales growth.</li>
+                        <li>Analyzed call outcomes and customer feedback to identify patterns; personalized sales scripts and reported systemic issues to management, contributing to process development and increased sales conversions.</li>
+                        <li>Consistently exceeded KPIs for call quality, customer satisfaction (CSAT), and resolution time through efficient documentation and persuasive communication.</li>
+                    </ul>
+                </div>
+                <div class="card job">
+                    <h3>Customer Service Associate (Non-Voice)<span>E-commerce Platform | 3 Years</span></h3>
+                    <ul>
+                        <li>Managed 100+ simultaneous live chats daily, providing issue resolution and product assistance while maintaining a 95%+ CSAT score.</li>
+                        <li>Proactively identified and tracked recurring product/platform issues in Excel, suggesting process improvements that led to increased efficiency and customer satisfaction.</li>
+                        <li>Recognized as a top performer for 3 consecutive months and entrusted to train new hires and act as an interim team lead, auditing chat quality and serving as a subject-matter expert.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- ================================== -->
+    <!-- FOOTER & CONTACT -->
+    <!-- ================================== -->
+    <footer id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <p>I'm currently seeking opportunities in Data Analysis. I'd love to discuss how my skills can bring value to your team.</p>
+            <div class="social-links">
+                <a href="mailto:mayurbairagi728@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <!-- 🔗 IMPORTANT: Add your LinkedIn profile URL here! -->
+                <a href="www.linkedin.com/in/mayur-bairagi-11b4a0293" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                <!-- 🔗 You can also add a GitHub link if you create one -->
+                <!-- <a href="#" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a> -->
+            </div>
+            <p style="margin-top:30px; font-size: 0.9rem;">&copy; 2024 Mayur B. Built with strategy and code.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+```
+
